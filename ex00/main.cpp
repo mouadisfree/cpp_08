@@ -12,8 +12,8 @@ int main()
 
     try
     {
-        easyfind(v, 20);
-        std::cout << "Found in vector ✅" << std::endl;
+        std::vector<int>::iterator it = easyfind(v, 20);
+        std::cout << "Found in vector ✅ : " << *it << std::endl;
     }
     catch (std::exception& e)
     {
@@ -27,8 +27,8 @@ int main()
 
     try
     {
-        easyfind(l, 2);
-        std::cout << "Found in list ✅" << std::endl;
+        std::list<int>::iterator it = easyfind(l, 2);
+        std::cout << "Found in list ✅ : " << *it << std::endl;
     }
     catch (std::exception& e)
     {
