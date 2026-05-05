@@ -1,6 +1,23 @@
 #include "Span.hpp"
 
+Span::Span() : _maxSize(0) {}
+
 Span::Span(unsigned int N) : _maxSize(N) {}
+
+Span::Span(const Span& other)
+{
+    *this = other;
+}
+
+Span& Span::operator=(const Span& other)
+{
+    if (this != &other)
+    {
+        this->_maxSize = other._maxSize;
+        this->_data = other._data;
+    }
+    return *this;
+}
 
 Span::~Span() {}
 

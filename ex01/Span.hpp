@@ -13,7 +13,10 @@ class Span
         std::vector<int> _data;
 
     public:
+        Span();
         Span(unsigned int N);
+        Span(const Span& other);
+        Span& operator=(const Span& other);
         ~Span();
 
         void addNumber(int n);

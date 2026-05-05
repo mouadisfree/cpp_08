@@ -19,21 +19,6 @@ int main()
     {
         std::cout << "Not found in vector ❌" << std::endl;
     }
-
-    std::list<int> l;
-    l.push_back(1);
-    l.push_back(2);
-    l.push_back(3);
-
-    try
-    {
-        std::list<int>::iterator it = easyfind(l, 2);
-        std::cout << "Found in list ✅ : " << *it << std::endl;
-    }
-    catch (std::exception& e)
-    {
-        std::cout << "Not found in list ❌" << std::endl;
-    }
-
+    
     return 0;
 }
